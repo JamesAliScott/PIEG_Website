@@ -19,21 +19,7 @@ DEFAULT_SOURCE = (
     / "AzureDLS"
     / "combined_metadata_2026-10-20.csv"
 )
-POINT_FIELDS = [
-    "record_id",
-    "bin_datetime",
-    "source_container",
-    "source_type",
-    "start_lat",
-    "start_lon",
-    "end_lat",
-    "end_lon",
-    "distance_travelled_km",
-    "hits",
-    "misses",
-    "total_hits_misses",
-    "hit_proportion",
-]
+POINT_FIELDS = ["datetime", "lat", "lon"]
 REQUIRED_FIELDS = {
     "bin_datetime",
     "source_container",
@@ -218,14 +204,15 @@ def prepare(source: Path, output_dir: Path) -> dict[str, Any]:
         for row in valid_rows:
             writer.writerow(
                 {
-                    key: format_number(value) if isinstance(value, float) or value is None else value
-                    for key, value in row.items()
+                    "datetime": row["bin_datetime"],
+                    "lat": format_number(row["start_lat"]),
+                    "lon": format_number(row["start_lon"]),
                 }
             )
 
     summary_path: Path | None = None
     if len(valid_rows) > SUMMARY_THRESHOLD:
-        grouped: dict[tuple[str, float, float, str, str], dict[str, float]] = defaultdict(
+        grouped: dict[tuple[str, float, float], dict[str, float]] = defaultdict(
             lambda: {"bin_count": 0, "total_distance_km": 0, "hits": 0, "misses": 0}
         )
         for row in valid_rows:
@@ -233,7 +220,7 @@ def prepare(source: Path, output_dir: Path) -> dict[str, Any]:
             month = timestamp.strftime("%Y-%m") if timestamp else "unknown"
             grid_lat = round(round(row["start_lat"] / SUMMARY_GRID_DEGREES) * SUMMARY_GRID_DEGREES, 3)
             grid_lon = round(round(row["start_lon"] / SUMMARY_GRID_DEGREES) * SUMMARY_GRID_DEGREES, 3)
-            key = (month, grid_lat, grid_lon, row["source_container"], row["source_type"])
+            key = (month, grid_lat, grid_lon)
             group = grouped[key]
             group["bin_count"] += 1
             group["total_distance_km"] += row["distance_travelled_km"] or 0
@@ -241,22 +228,16 @@ def prepare(source: Path, output_dir: Path) -> dict[str, Any]:
             group["misses"] += row["misses"] or 0
 
         summary_path = output_dir / "cefas_sampling_summary.csv"
-        summary_fields = ["month", "grid_lat", "grid_lon", "source_container", "source_type", "bin_count", "total_distance_km", "hits", "misses"]
+        summary_fields = ["datetime", "lat", "lon"]
         with summary_path.open("w", encoding="utf-8", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=summary_fields)
             writer.writeheader()
             for key, totals in sorted(grouped.items()):
                 writer.writerow(
                     {
-                        "month": key[0],
-                        "grid_lat": format_number(key[1]),
-                        "grid_lon": format_number(key[2]),
-                        "source_container": key[3],
-                        "source_type": key[4],
-                        "bin_count": int(totals["bin_count"]),
-                        "total_distance_km": format_number(totals["total_distance_km"]),
-                        "hits": format_number(totals["hits"]),
-                        "misses": format_number(totals["misses"]),
+                        "datetime": key[0],
+                        "lat": format_number(key[1]),
+                        "lon": format_number(key[2]),
                     }
                 )
 

@@ -1,5 +1,5 @@
 {
-  "review_note": "DRAFT: These organisation locations and details must be reviewed and approved by PIUG before public release. Coordinates are approximate institution locations, not instrument or sampling locations.",
+  "review_note": "DRAFT: These organisation locations and details must be reviewed and approved by PIEG before public release. Coordinates are approximate institution locations, not instrument or sampling locations.",
   "institutions": [
     {"id":"cef","institution":"Centre for Environment, Fisheries and Aquaculture Science","short_name":"Cefas","city":"Lowestoft","country":"United Kingdom","latitude":52.45,"longitude":1.73,"status":"member","instrument_status":"operational","platforms":["RV Cefas Endeavour"],"public_url":"","notes":"Instrument user"},
     {"id":"nioz","institution":"Royal Netherlands Institute for Sea Research","short_name":"NIOZ","city":"Yerseke","country":"Netherlands","latitude":51.49,"longitude":4.05,"status":"member","instrument_status":"unknown","platforms":["Flexible monitoring container"],"public_url":"","notes":"Instrument user"},

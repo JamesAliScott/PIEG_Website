@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="The Plankton Imager User Group connects the international community using the Pi-10 Plankton Imager.">
+    <meta name="description" content="The Plankton Imager Expert Group connects the international community using the Pi-10 Plankton Imager.">
     <meta name="theme-color" content="#092c3c">
-    <title>Plankton Imager User Group | PIUG</title>
+    <title>Plankton Imager Expert Group | PIEG</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
     <script defer src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script defer src="js/app.js?v=4"></script>
     <script defer src="js/institutions-map.js?v=4"></script>
-    <script defer src="js/sampling-map.js?v=3"></script>
+    <script defer src="js/sampling-map.js?v=4"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -28,7 +28,7 @@
         <a href="#publications">Publications</a>
         <a href="#steering-committee">Steering committee</a>
         <a href="#membership">Participation agreement</a>
-        <a class="nav-join" href="#join">Join PIUG <span aria-hidden="true">↗</span></a>
+        <a class="nav-join" href="#join">Join PIEG <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
@@ -37,7 +37,7 @@
         <div class="hero-grain" aria-hidden="true"></div>
         <div class="hero-content">
           <p class="eyebrow"><span class="eyebrow-dot"></span> An international scientific network</p>
-          <h1>Plankton Imager<br><em>User Group</em></h1>
+          <h1>Plankton Imager<br><em>Expert Group</em></h1>
           <p class="hero-subtitle">Connecting the international community using the Pi-10 Plankton Imager to study plankton and suspended particles</p>
           <p class="hero-intro">Scientists, engineers and data specialists sharing experience, improving methods and turning continuous plankton imagery into robust scientific and monitoring evidence.</p>
           <div class="hero-actions">
@@ -55,13 +55,13 @@
         <div class="about-grid">
           <div><h2>One instrument.<br><span>Many perspectives.</span></h2></div>
           <div class="about-copy">
-            <p class="lead">The Plankton Imager User Group brings together people using, supporting and exploring the Pi-10 across marine science and monitoring.</p>
+            <p class="lead">The Plankton Imager Expert Group brings together people using, supporting and exploring the Pi-10 across marine science and monitoring.</p>
             <p>The Pi-10 is a high-speed colour line-scan imaging system for plankton and suspended particles. Water is pumped continuously through a flowcell. All particles above 100 µm are counted and a subset is imaged, with up to 100,000 images captured per minute at a continuous flow rate of 34 L per minute.</p>
             <p>Individual images are extracted and referenced with time and geolocation. The instrument can operate underway or moored, supporting high-resolution observations of plankton, including size and image-based taxonomic identity. Images and derived classifications require appropriate quality checks.</p>
             <a class="inline-link" href="#activities">How we work <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div id="activities" class="activity-grid" aria-label="PIUG activities">
+        <div id="activities" class="activity-grid" aria-label="PIEG activities">
           <article class="activity-item"><span class="activity-number">01</span><h3>Machine learning</h3><p>Improve classification tools through shared expertise and careful evaluation.</p></article>
           <article class="activity-item"><span class="activity-number">02</span><h3>Shared image libraries</h3><p>Develop reusable image libraries, learning sets and classifiers.</p></article>
           <article class="activity-item"><span class="activity-number">03</span><h3>Workflow harmonisation</h3><p>Compare approaches and make analysis more consistent across teams.</p></article>
@@ -72,7 +72,7 @@
           <article class="activity-item"><span class="activity-number">08</span><h3>Meetings and workshops</h3><p>Meet online regularly and bring the group together in person about annually.</p></article>
           <article class="activity-item"><span class="activity-number">09</span><h3>FAIR data development</h3><p>Explore responsible data sharing that is findable, accessible, interoperable and reusable.</p></article>
         </div>
-        <p class="collaboration-note"><span class="note-mark" aria-hidden="true">↗</span> PIUG complements wider plankton-imaging and marine-monitoring initiatives, including work connected to ICES WGZE. This describes collaboration, not formal endorsement.</p>
+        <p class="collaboration-note"><span class="note-mark" aria-hidden="true">↗</span> PIEG complements wider plankton-imaging and marine-monitoring initiatives, including work connected to ICES WGZE. This describes collaboration, not formal endorsement.</p>
       </section>
 
       <section id="sampling" class="section sampling-section">
@@ -109,7 +109,7 @@
 
       <section id="network" class="section network-section">
         <div class="section-heading">
-          <div><div class="section-kicker">03 / Community</div><h2>The PIUG network</h2></div>
+          <div><div class="section-kicker">03 / Community</div><h2>The PIEG network</h2></div>
           <p>Institutions participating in the group. Markers show organisation locations, not instrument or sampling locations.</p>
         </div>
         <div class="map-shell">
@@ -118,7 +118,7 @@
             <label class="field"><span>Country</span><select id="institution-country"><option value="">All countries</option></select></label>
             <button id="institution-reset" class="icon-button" type="button" title="Reset map view and filters" aria-label="Reset map view and filters">↺</button>
           </div>
-          <div class="map-wrap"><div id="institutions-map" class="map" role="region" aria-label="Interactive map of PIUG institutions"></div><p id="institutions-error" class="map-message" role="status" hidden></p></div>
+          <div class="map-wrap"><div id="institutions-map" class="map" role="region" aria-label="Interactive map of PIEG institutions"></div><p id="institutions-error" class="map-message" role="status" hidden></p></div>
           <div class="map-caption"><span><i class="legend-dot legend-member"></i> Group member</span><span>Approximate organisation locations</span></div>
           <div id="institution-list" class="institution-list" aria-label="Institution directory"></div>
         </div>
@@ -134,16 +134,16 @@
 
       <section id="join" class="join-section">
         <div class="section-kicker">05 / Get involved</div>
-        <div class="join-grid"><h2>Better plankton<br><em>observations, together.</em></h2><div><p>PIUG welcomes people using or considering the Pi-10, and colleagues interested in imaging workflows, machine learning and marine monitoring.</p><button id="contact-reveal" class="button button-light" type="button" disabled>Reveal contact email</button></div></div>
+        <div class="join-grid"><h2>Better plankton<br><em>observations, together.</em></h2><div><p>PIEG welcomes people using or considering the Pi-10, and colleagues interested in imaging workflows, machine learning and marine monitoring.</p><button id="contact-reveal" class="button button-light" type="button" disabled>Reveal contact email</button></div></div>
       </section>
 
       <section id="membership" class="section platform-section">
         <div class="section-heading">
-          <div><div class="section-kicker">06 / Membership</div><h2>Plankton Imager User Group Participation Agreement</h2></div>
+          <div><div class="section-kicker">06 / Membership</div><h2>Plankton Imager Expert Group Participation Agreement</h2></div>
         </div>
         <div class="membership-terms">
           <section><h3>1. Purpose</h3>
-            <p>The Plankton Imager User Group (PIUG) promotes collaboration, knowledge exchange, data sharing and best practice among parties using or supporting Plankton Imager systems (e.g. Pi-10).</p>
+            <p>The Plankton Imager Expert Group (PIEG) promotes collaboration, knowledge exchange, data sharing and best practice among parties using or supporting Plankton Imager systems (e.g. Pi-10).</p>
             <p>The Group operates on principles of trust, reciprocity, mutual benefit and respect for members' intellectual property and data.</p>
           </section>
           <section><h3>2. Membership</h3>
@@ -157,12 +157,12 @@
             <p>Membership does not grant rights to reproduce, redistribute, modify, commercialise or develop derivative products from another member's resources without prior written permission.</p>
           </section>
           <section><h3>4. Sharing of Resources</h3>
-            <p>Resources shared within PIUG may only be used for purposes authorised by the contributing parties.</p>
+            <p>Resources shared within PIEG may only be used for purposes authorised by the contributing parties.</p>
             <p>Unless expressly permitted in writing, members must not:</p>
             <ul><li>Share resources with third parties or upload them to public repositories</li><li>Use resources for commercial purposes</li><li>Retrain, redistribute or develop derivative classifiers or models</li></ul>
           </section>
           <section><h3>5. Confidentiality</h3>
-            <p>Members must respect the confidentiality of information shared within PIUG, including technical developments, unpublished results, funding opportunities and strategic or commercial plans.</p>
+            <p>Members must respect the confidentiality of information shared within PIEG, including technical developments, unpublished results, funding opportunities and strategic or commercial plans.</p>
             <p>Confidential information must not be disclosed outside authorised parties and/or personnel without the originating member's permission.</p>
           </section>
           <section><h3>6. Publications and Scientific Collaboration</h3>
@@ -171,20 +171,20 @@
             <p>Unpublished data must not be published without written consent by the party generating the data and results.</p>
           </section>
           <section><h3>7. Joint Funding Activities</h3>
-            <p>Participation in PIUG does not confer rights to join funding proposals or commercially exploit resources developed by other members.</p>
+            <p>Participation in PIEG does not confer rights to join funding proposals or commercially exploit resources developed by other members.</p>
             <p>Members must not misuse confidential information or appropriate proposal concepts shared within the Group.</p>
             <p>Joint funding or commercial activities involving members' resources require separate agreements between the relevant parties.</p>
           </section>
           <section><h3>8. Withdrawal and Termination</h3>
-            <p>Upon leaving the Plankton Imager User Group (PIUG):</p>
+            <p>Upon leaving the Plankton Imager Expert Group (PIEG):</p>
             <ul><li>Ownership of all previously shared resources remains unchanged;</li><li>Access to restricted resources may be withdrawn;</li><li>Confidentiality obligations remain in force.</li></ul>
           </section>
           <section><h3>9. Governance</h3>
-            <p id="steering-committee">A Steering Committee oversees membership, management of shared resources, dispute resolution and periodic review of this Agreement. Committee membership will be listed on the PIUG homepage once confirmed.</p>
+            <p id="steering-committee">A Steering Committee oversees membership, management of shared resources, dispute resolution and periodic review of this Agreement. Committee membership will be listed on the PIEG homepage once confirmed.</p>
           </section>
         </div>
       </section>
     </main>
-    <footer class="site-footer"><a class="footer-brand" href="#home">PIUG <span>Plankton Imager User Group</span></a><span>International science, shared practice.</span><a href="#home">Back to top ↑</a></footer>
+    <footer class="site-footer"><a class="footer-brand" href="#home">PIEG <span>Plankton Imager Expert Group</span></a><span>International science, shared practice.</span><a href="#home">Back to top ↑</a></footer>
   </body>
 </html>

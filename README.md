@@ -1,3 +1,3 @@
-# Plankton Imager User Group
+# Plankton Imager Expert Group
 
-Website for the Plankton Imager User Group: https://jamesaliscott.github.io/PIUG_Website/
+Website for the Plankton Imager Expert Group (PIEG): https://jamesaliscott.github.io/PIUG_Website/

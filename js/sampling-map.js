@@ -85,11 +85,11 @@
         download: true, header: true, skipEmptyLines: "greedy",
         error: reject,
         complete: (result) => {
-          if (result.errors.length || !["institute", "datetime", "lat", "lon"].every((field) => result.meta.fields?.includes(field))) {
+          if (result.errors.length || !["datetime", "lat", "lon"].every((field) => result.meta.fields?.includes(field))) {
             reject(new Error(`Invalid sampling data: ${path}`));
             return;
           }
-          const valid = result.data.filter((row) => row.institute === institute && row.lat !== "" && row.lon !== "")
+          const valid = result.data.filter((row) => row.lat !== "" && row.lon !== "")
             .map((row) => {
               const time = Date.parse(row.datetime.replace(" ", "T") + (/[zZ]|[+-]\d\d:\d\d$/.test(row.datetime) ? "" : "Z"));
               return { institute, datetime: row.datetime, lat: Number(row.lat), lon: Number(row.lon), time, year: Number.isFinite(time) ? new Date(time).getUTCFullYear() : null };

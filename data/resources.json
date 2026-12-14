@@ -5,6 +5,6 @@
   {"title":"Data standards","category":"Data practice","description":"Emerging conventions for metadata, processing and exchange.","url":"","status":"In development"},
   {"title":"Machine-learning tools","category":"Analysis","description":"Tools and workflows for image classification and quality review.","url":"","status":"To be confirmed"},
   {"title":"Publications","category":"Evidence","description":"Peer-reviewed research and technical outputs from the community.","url":"","status":"To be confirmed"},
-  {"title":"PIUG meetings and workshops","category":"Community","description":"Notes and materials from online meetings and in-person workshops.","url":"","status":"To be confirmed"},
+  {"title":"PIEG meetings and workshops","category":"Community","description":"Notes and materials from online meetings and in-person workshops.","url":"","status":"To be confirmed"},
   {"title":"PlanktoShare and shared data","category":"Data sharing","description":"Shared-data resources and FAIR data development.","url":"","status":"To be confirmed"}
 ]
